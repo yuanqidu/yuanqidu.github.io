@@ -25,7 +25,7 @@ As a passionate community builder, he has organized over 30 events including con
 
 ## News
 - Check out my new blog [Towards Recursive Self-Improvement in AI Scientists](https://medium.com/@yuanqidu/towards-recursive-self-improvement-in-ai-scientists-f7a09c062d1c)!
-- Check out our recent effort in scaling up neural samplers to study fundamental problems in disordered systems, [ATLAS](https://arxiv.org/abs/2607.19198) and [JANUS](https://arxiv.org/abs/2608.19116)!
+- Check out our recent effort in scaling up neural samplers for a new era of molecular simulation, [ATLAS](https://arxiv.org/abs/2607.19198), [JANUS](https://arxiv.org/abs/2608.19116) and [OMNIA](https://arxiv.org/abs/2611.39058)!
 - I will serve as a workshop co-chair at ICLR 2027!
 - Check out the 8th [AI for Science workshop](https://ai4sciencecommunity.github.io/neurips26.html), with NeurIPS, Sydney! 
 <!-- - Check out our summer [AI Scientist one-day workshop](https://ai-scientist-workshop.github.io/) and [Generative Modeling & Sampling two-day workshop](https://www.microsoft.com/en-us/research/event/msrne-generative-modeling-sampling-workshop/) at Cambridge, MA! -->

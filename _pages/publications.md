@@ -27,6 +27,11 @@ googlescholar: https://scholar.google.com/citations?user=fAc_zZMAAAAJ&hl=en
     <p class="subtitle-aux"><b>This page is updated periodically, mainly for selected work. For an exhaustive list, please check my <a href="https://scholar.google.com/citations?user=fAc_zZMAAAAJ&hl=en">Google Scholar</a>.</b></p>
     <div id="pub-card-container" class="activated hide">
       <div class="pub-card" data-topic="control-sampling" data-year="2026" data-selected="true">
+          <strong>OMNIA: Universal Neural Samplers for Atomistic Simulation</strong><br>
+          <em>Mouyang Cheng, Denis Blessing, Jiajun He, Mingda Li, Carles Domingo-Enrich, <b>Yuanqi Du</b></em><br>
+          arXiv preprint arXiv:2611.39058 | <a href="https://arxiv.org/abs/2611.39058">paper</a>
+      </div>
+      <div class="pub-card" data-topic="control-sampling" data-year="2026" data-selected="true">
           <strong>Pharos: Learning to Control Rare Events at Scale</strong><br>
           <em>Jiajun He, Jacky Chen, Weiliang Luo, Heather Kulik, David R. Koes, Carles Domingo-Enrich†, <b>Yuanqi Du†</b></em><br>
           arXiv preprint arXiv:2611.26765 | <a href="https://arxiv.org/abs/2611.26765">paper</a>
@@ -45,6 +50,11 @@ googlescholar: https://scholar.google.com/citations?user=fAc_zZMAAAAJ&hl=en
           <strong>MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery</strong><br>
           <em>Yikun Zhang, Xiwei Cheng, Mingze Yuan, ..., Tianyu Liu†, <b>Yuanqi Du†</b>, Nir Hacohen†, James J. Collins†, Wengong Jin†</em><br>
           arXiv preprint arXiv:2610.39714 | <a href="https://arxiv.org/abs/2610.39714">paper</a>
+      </div>
+      <div class="pub-card" data-topic="control-sampling" data-year="2026" data-selected="true">
+          <strong>Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles</strong><br>
+          <em>Jiajun He, Denis Blessing, <b>Yuanqi Du</b>, Carles Domingo-Enrich</em><br>
+          arXiv preprint arXiv:2611.35022 | <a href="https://arxiv.org/abs/2611.35022">paper</a>
       </div>
       <div class="pub-card" data-topic="control-sampling" data-year="2026" data-selected="true">
           <strong>Rare Event Analysis via Stochastic Optimal Control</strong><br>
