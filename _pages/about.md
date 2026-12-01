@@ -30,7 +30,7 @@ As a passionate community builder, he has organized over 30 events including con
   <video src="/preview/neural-samplers-linkedin/linkedin.webm" poster="/preview/neural-samplers-linkedin/linkedin_thumbnail.png" autoplay loop muted playsinline controls style="width:100%; max-width:600px; display:block; margin:0.5em 0; border-radius:6px;"></video>
 - Check out [Pharos](https://arxiv.org/abs/2611.26765), our new work on learning to control rare events at scale!
 
-  <video class="gif-fallback" src="/preview/pharos-linkedin/media/linkedin.webm" autoplay loop muted playsinline style="width:100%; max-width:600px; display:block; margin:0.5em 0; border-radius:6px;"></video>
+  <video class="gif-fallback" src="/preview/pharos-linkedin/media/linkedin.webm" poster="/preview/pharos-linkedin/media/linkedin_thumbnail.png" autoplay loop muted playsinline controls style="width:100%; max-width:600px; display:block; margin:0.5em 0; border-radius:6px;"></video>
 - I will serve as a workshop co-chair at ICLR 2027!
 - Check out the 8th [AI for Science workshop](https://ai4sciencecommunity.github.io/neurips26.html), with NeurIPS, Sydney! 
 <!-- - Check out our summer [AI Scientist one-day workshop](https://ai-scientist-workshop.github.io/) and [Generative Modeling & Sampling two-day workshop](https://www.microsoft.com/en-us/research/event/msrne-generative-modeling-sampling-workshop/) at Cambridge, MA! -->
